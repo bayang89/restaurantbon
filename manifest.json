@@ -1,0 +1,10 @@
+{
+  "name": "Restaurant Bon",
+  "short_name": "Restaurant Bon",
+  "description": "Application de gestion pour restaurant",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#171b22",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
