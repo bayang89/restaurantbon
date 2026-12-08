@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171b22">
+  <title>Restaurant Bon</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="icon.svg">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">RB</span><strong>Restaurant Bon</strong></div>
+    <nav>
+      <button class="nav-item active" data-view="dashboard"><span>▦</span> Tableau de bord</button>
+      <button class="nav-item" data-view="orders"><span>▤</span> Commandes</button>
+      <button class="nav-item" data-view="tables"><span>⊞</span> Salle</button>
+      <button class="nav-item" data-view="menu"><span>🍽</span> Carte</button>
+      <button class="nav-item" data-view="kitchen"><span>♨</span> Cuisine</button>
+      <button class="nav-item" data-view="reports"><span>↗</span> Rapports</button>
+    </nav>
+  </aside>
+  <main>
+    <header class="topbar">
+      <button id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+      <div><strong id="page-title">Tableau de bord</strong><small id="today"></small></div>
+      <div class="top-actions"><span id="sync-status" class="status">● En ligne</span><div class="avatar">AB</div></div>
+    </header>
+    <section id="app" class="content"></section>
+  </main>
+
+  <dialog id="order-dialog">
+    <form id="order-form">
+      <div class="dialog-head"><h2>Nouvelle commande</h2><button type="button" class="icon-btn" data-close>×</button></div>
+      <label>Table <select id="order-table" required></select></label>
+      <label>Client <input id="order-client" value="Table" required></label>
+      <label>Plats <select id="order-dishes" multiple size="6"></select></label>
+      <div class="dialog-actions"><button type="button" class="secondary" data-close>Annuler</button><button type="submit" class="primary">Créer la commande</button></div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
